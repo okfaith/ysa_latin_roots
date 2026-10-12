@@ -189,7 +189,7 @@ section[hidden]{display:none}
   <section id="edit" hidden></section>
 </div>
 
-<script type="application/json" id="deck-data">{"title": "Greek and Latin Roots", "cards": [{"root": "log, logue", "meaning": "speech, study of, written work, word"}, {"root": "mono", "meaning": "one, single"}, {"root": "arch", "meaning": "ruler, principal, first"}, {"root": "cracy, crat", "meaning": "rule, government"}, {"root": "the, theo", "meaning": "God, a god"}, {"root": "dia, di", "meaning": "thorough, through, across"}, {"root": "gon", "meaning": "angle"}, {"root": "poly", "meaning": "many"}, {"root": "gamy, gamous", "meaning": "marriage, union"}, {"root": "bi", "meaning": "twice, two"}]}</script>
+<script type="application/json" id="deck-data">{"title": "Greek and Latin Roots", "cards": [{"root": "ann, enn", "meaning": "yearly, years"}, {"root": "centi", "meaning": "hundred, hundredth"}, {"root": "ped, pod", "meaning": "foot"}, {"root": "cycle", "meaning": "circle"}, {"root": "ops, opt, opia", "meaning": "eye, see, inspection"}, {"root": "auto", "meaning": "self"}, {"root": "cur", "meaning": "care, attention"}, {"root": "vis, vid", "meaning": "see"}, {"root": "grade, gress", "meaning": "step, go, walk"}, {"root": "ad, ag, ac", "meaning": "to, toward, at"}]}</script>
 
 <script id="app-script">
 (function(){
@@ -251,7 +251,7 @@ section[hidden]{display:none}
       gender = b.dataset.g;
       try { localStorage.setItem(VOICE_KEY, gender); } catch(e){}
       renderVoicePicker();
-      speak('Hello! Mono means one.');
+      speak('Hello! Auto means self.');
     });
   }
   if ('speechSynthesis' in window){
