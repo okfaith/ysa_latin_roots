@@ -190,7 +190,7 @@ section[hidden]{display:none}
   <section id="edit" hidden></section>
 </div>
 
-<script type="application/json" id="deck-data">{"title": "Greek and Latin Roots", "cards": [{"root": "tract", "meaning": "draw, pull"}, {"root": "it", "meaning": "go"}, {"root": "circ, circum", "meaning": "circle around"}, {"root": "ven, vent", "meaning": "come"}, {"root": "trans", "meaning": "across, through"}, {"root": "mit, miss", "meaning": "send, throw"}, {"root": "com, con, co, col, cor", "meaning": "together, with, fully"}, {"root": "par", "meaning": "to set or get ready"}, {"root": "fer", "meaning": "carry, bear, bring"}, {"root": "sub, sup, sus", "meaning": "under, less than"}]}</script>
+<script type="application/json" id="deck-data">{"title": "Greek and Latin Roots", "cards": [{"root": "pre", "meaning": "before, in front of"}, {"root": "dict", "meaning": "speak, say"}, {"root": "contra, counter", "meaning": "against, opposite"}, {"root": "able, ible", "meaning": "able to"}, {"root": "re", "meaning": "again"}, {"root": "ex, e, ef, ec", "meaning": "out, former, entirely"}, {"root": "an, a", "meaning": "without, not"}, {"root": "port", "meaning": "carry, bear, bring"}, {"root": "onym", "meaning": "name, word"}, {"root": "pel", "meaning": "push, drive"}]}</script>
 
 <script id="app-script">
 (function(){
@@ -252,7 +252,7 @@ section[hidden]{display:none}
       gender = b.dataset.g;
       try { localStorage.setItem(VOICE_KEY, gender); } catch(e){}
       renderVoicePicker();
-      speak('Hello! Trans means across.');
+      speak('Hello! Pre means before.');
     });
   }
   if ('speechSynthesis' in window){
